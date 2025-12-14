@@ -1,0 +1,204 @@
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>login and registration</title>
+	<link rel="stylesheet" href="sign_up_style.css">
+	<script src="https://kit.fontawesome.com/b99e675b6e.js"></script>
+</head>
+<body>
+<script type="text/javascript">
+function myfun()
+{
+	var np=/^[a-zA-Z]+$/;
+	var pp=/^\d{10}$/;
+	var emailid=/^[A-Za-z0-9._-]+@[A-Za-z0-9.-]+\.([A-Za-z]{2,4})$/;
+	var pwd=/(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6}/;
+	var cpwd=/(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6}/;
+	
+	var fn=document.getElementById("t1").value;
+	if(fn=="")
+	{
+		document.getElementById("message1").innerHTML="**please enter first name";
+		
+		return false;
+	}
+	if(np.test(fn)==false)
+	{
+		document.getElementById("message1").innerHTML="**please enter only alphabets ";
+		
+		return false;
+	}
+	
+	
+	var ln=document.getElementById("t2").value;
+	if(ln=="")
+	{
+		document.getElementById("message2").innerHTML="**please enter last name";
+		return false;
+	}
+	if(np.test(ln)==false)
+	{
+		document.getElementById("message2").innerHTML="**please enter only alphabets ";
+		return false;
+	}
+	if((document.f1.r1.checked==false)&&(document.f1.r2.checked==false))
+	{
+		document.getElementById("message3").innerHTML="**please select a gender ";
+		return false;
+	}
+	
+	var exp=document.getElementById("t4").value;
+	if(exp=="")
+	{
+		document.getElementById("message4").innerHTML="**please enter experience ";
+		return false;
+
+	}
+	if(isNaN(exp))
+	{
+		document.getElementById("message4").innerHTML="**please enter only digits";
+		return false;
+	}
+	var pro=document.getElementById("t5").value;
+	if(pro=="")
+	{
+		document.getElementById("message5").innerHTML="**please enter profession ";
+		return false;
+
+	}
+	var add=document.getElementById("t6").value;
+	if(add=="")
+	{
+		document.getElementById("message6").innerHTML="**please enter address ";
+		return false;
+
+	}
+	var cont=document.getElementById("t7").value;
+	if(cont=="")
+	{
+		document.getElementById("message7").innerHTML="**please enter mobile number";
+		return false;
+	}
+	if(pp.test(cont)==false)
+	{
+		document.getElementById("message7").innerHTML="**mobile number must be 10 digits";
+		return false;
+	}
+	var mail=document.getElementById("t8").value;
+	if(mail=="")
+	{
+		document.getElementById("message8").innerHTML="**please enter mail id";
+		return false;
+	}
+	if(emailid.test(mail)==false)
+	{
+		document.getElementById("message8").innerHTML="**please enter valid mail id";
+		return false;
+	}
+	var pw=document.getElementById("t9").value;
+	if(pw=="")
+	{
+		document.getElementById("message9").innerHTML="**please enter password";
+		return false;
+	}
+	if(pwd.test(pw)==false)
+	{
+		document.getElementById("message9").innerHTML="**please enter valid password(must contain atleast one uppercase, one lowercase and one digit)";
+		return false;
+	}
+	var cpw=document.getElementById("t10").value;
+	if(cpw=="")
+	{
+		document.getElementById("message10").innerHTML="**please enter  confirm password";
+		return false;
+	}
+	if(cpwd.test(cpw)==false)
+	{
+		document.getElementById("message10").innerHTML="**please enter valid password(must contain atleast one uppercase, one lowercase and one digit)";
+		return false;
+	}
+	var password=document.getElementById("t9").value;
+	var confirm_password=document.getElementById("t10").value;
+	if(password!==confirm_password)
+	{
+		document.getElementById("message10").innerHTML="**confirm password not matched with password";
+		return false;
+	}
+    
+	
+		
+	
+}
+</script>
+<center>
+<form name="f1" action="login&signup.php" method="POST"  onsubmit="return myfun()">
+<div class="wrapper">
+	
+	<div class="header">
+		<div class="logo">
+		<p>counsellor page</p>
+		</div>
+		<div class="menu">
+			<ul>
+			<li><a href="login.php">login</a></li>
+			<li><a href="sign_up.html">sign_up</a></li>
+			</ul>
+		</div>
+	</div><br>
+	<div class="title">REGISTRATION</div>
+			
+<table>
+<tr><td><label><b>First Name</b><sup>*</sup></label></td>
+<td><input type="text" id="t1" name="fname" >
+
+<span id="message1" style="color:red;"></span>
+<br></td></tr>
+<tr><td><label><b>Last Name</b><sup>*</sup></label></td>
+<td><input type="text" id="t2" name="lname" >
+<span id="message2" style="color:red;"></span>
+<br></td></tr>
+<tr><td><label for="gender"><b>Gender</b><sup>*</sup></label></td>
+<td><input type="radio" id="r1" name="gender" value="male"><b>Male</b>
+<input type="radio" id="r2" name="gender" value="female"><b>Female</b>
+<span id="message3" style="color:red;" ></span>
+<br></td></tr>
+<tr><td><label><b>Experience</b><sup>*</sup></label></td>
+<td><input type="text" id="t4" name="exp">
+<span id="message4" style="color:red;"></span>
+<br></td></tr>
+<tr><td><label><b>Profession</b><sup>*</sup></label></td>
+<td><input type="text" id="t5" name="prof">
+<span id="message5" style="color:red;"></span>
+<br></td></tr>
+<tr><td><label><b>Address</b><sup>*</sup></label></td>
+<td><input type="text" id="t6" name="add">
+<span id="message6" style="color:red;"></span>
+<br></td></tr>
+<tr><td><label><b>Contact number</b><sup>*</sup></label></td>
+<td><input type="text" id="t7" name="number">
+<span id="message7" style="color:red;"></span>
+<br></td></tr>
+<tr><td><label><b>E-mail</b><sup>*</sup></label></td>
+<td><input type="text" id="t8" name="email">
+<span id="message8" style="color:red;"></span>
+<br></td></tr>
+<tr><td><label><b>Password</b><sup>*</sup></label></td>
+<td><input type="password" id="t9" name="psw" >
+<span id="message9" style="color:red;"></span>
+<br></td></tr>
+<tr><td><label><b>Confirm password</b><sup>*</sup></label></td>
+<td><input type="password" id="t10" name="cpsw" >
+<span id="message10" style="color:red;"></span>
+<br></td></tr>
+<tr><td>
+<div class="prey">
+<center><input type="submit" id="b1" value="submit" name="submit"></center>
+</td></tr>
+</table>
+</div>
+</div>
+</form>
+</form>
+</center>
+</body>
+</html>

@@ -1,0 +1,354 @@
+-- phpMyAdmin SQL Dump
+-- version 4.8.5
+-- https://www.phpmyadmin.net/
+--
+-- Host: 127.0.0.1
+-- Generation Time: Sep 28, 2020 at 11:49 AM
+-- Server version: 10.1.38-MariaDB
+-- PHP Version: 7.3.2
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+SET AUTOCOMMIT = 0;
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+
+--
+-- Database: `adminpanel`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `appointment`
+--
+
+CREATE TABLE `appointment` (
+  `Appointment_Id` int(11) NOT NULL,
+  `PatientName` varchar(30) NOT NULL,
+  `Age` int(3) NOT NULL,
+  `counsellorname` varchar(10) NOT NULL,
+  `phone` varchar(15) NOT NULL,
+  `Email` varchar(30) NOT NULL,
+  `Gender` varchar(8) NOT NULL,
+  `date` date NOT NULL,
+  `time` int(11) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+--
+-- Dumping data for table `appointment`
+--
+
+INSERT INTO `appointment` (`Appointment_Id`, `PatientName`, `Age`, `counsellorname`, `phone`, `Email`, `Gender`, `date`, `time`) VALUES
+(10001, 'saravanan', 12, '1', '8098668054', 'saravanandons89gmail.com', 'Male', '2020-09-15', 3),
+(10002, 'sheetal', 20, '1', '8098668053', 'vasaham1386@gmail.com', 'Male', '2020-09-15', 6),
+(10003, 'Harsh', 25, '4', '7358633500', '1899046@saec.ac.in', 'Male', '2020-08-06', 4),
+(10004, 'Malini', 25, '3', '7567897950', '1899046@saec.ac.in', 'Female', '2020-10-22', 6),
+(10005, 'Lakshmi', 21, '2', '7456789032', '1899046@saec.ac.in', 'Female', '2021-01-07', 5),
+(10006, 'Saranya', 20, '3', '8754523146', 'sheetalsreedhar24@gmail.com', 'Female', '2020-10-28', 3),
+(10007, 'shravani', 21, '4', '8543768890', '1899046@saec.ac.in', 'Female', '2020-09-30', 2),
+(10009, 'Siva', 21, '1', '8789833057', 'sivasoft65@gmail.com', 'Male', '2020-09-17', 2),
+(10010, 'Santhi', 21, '1', '8056120040', 'sivasoft65@gmail.com', 'Female', '2020-09-09', 2),
+(10011, 'sreedhar', 25, '1', '9789833057', 'sivasoft65@gmail.com', 'Male', '2020-09-17', 4);
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `contact`
+--
+
+CREATE TABLE `contact` (
+  `id` int(11) NOT NULL,
+  `FirstName` varchar(20) NOT NULL,
+  `LastName` varchar(20) NOT NULL,
+  `Mobilenumber` varchar(10) NOT NULL,
+  `Email` varchar(30) NOT NULL,
+  `Message` varchar(300) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+--
+-- Dumping data for table `contact`
+--
+
+INSERT INTO `contact` (`id`, `FirstName`, `LastName`, `Mobilenumber`, `Email`, `Message`) VALUES
+(1, 'sheetal', 'sreedhar', '9025212196', '1899046@saec.ac.in', 'Im having a problem with the website.');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `counseller_tb`
+--
+
+CREATE TABLE `counseller_tb` (
+  `counseller_id` int(11) NOT NULL,
+  `counseller_name` varchar(50) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+--
+-- Dumping data for table `counseller_tb`
+--
+
+INSERT INTO `counseller_tb` (`counseller_id`, `counseller_name`) VALUES
+(1, 'Dr Vishnu'),
+(2, 'Dr Sobana'),
+(3, 'Dr Ghazila Nasim'),
+(4, 'Dr Pushpa'),
+(5, 'Dr Jayendran');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `counsellor`
+--
+
+CREATE TABLE `counsellor` (
+  `counseller_id` int(11) NOT NULL,
+  `fname` varchar(20) NOT NULL,
+  `lname` varchar(20) NOT NULL,
+  `email` varchar(30) NOT NULL,
+  `number` varchar(10) NOT NULL,
+  `add` varchar(10) NOT NULL,
+  `exp` int(10) NOT NULL,
+  `prof` varchar(20) NOT NULL,
+  `gender` varchar(10) NOT NULL,
+  `psw` varchar(20) NOT NULL,
+  `cpsw` varchar(20) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+--
+-- Dumping data for table `counsellor`
+--
+
+INSERT INTO `counsellor` (`counseller_id`, `fname`, `lname`, `email`, `number`, `add`, `exp`, `prof`, `gender`, `psw`, `cpsw`) VALUES
+(1, 'Vishnu', 'Ramachandra', 'vish2898@gmail.com', '7857735432', 'No 16/17,K', 3, 'Pshycologist', 'male', 'Vishnu@123', 'Vishnu@123'),
+(2, 'Shobana', 'Ramesh', 'shobu123@gmail.com', '9025215678', 'No 16/17,K', 2, 'Pshycologist', 'female', 'Shobana#12', 'Shobana#12'),
+(3, 'Ghazila', 'Nazim', 'ghaziya@gmail.com', '8002421218', 'No 16/17,K', 5, 'Pshycologist', 'female', 'Ghaziya@99', 'Ghaziya@99'),
+(4, 'Pushpa', 'Ravi', 'ravipushpa@gmail.com', '7856779967', 'No 16/17,K', 1, 'Pshycologist', 'female', 'Candy@1234', 'Candy@1234'),
+(5, 'Jayendran', 'Arumugam', 'jayan15678@gmail.com', '9067890196', 'No 16/17,K', 7, 'Pshycologist', 'male', 'Jayan#28', 'Jayan#28');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `drug`
+--
+
+CREATE TABLE `drug` (
+  `username` varchar(20) NOT NULL,
+  `password` varchar(20) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+--
+-- Dumping data for table `drug`
+--
+
+INSERT INTO `drug` (`username`, `password`) VALUES
+('Sheetal', 'Sheetal@24'),
+('Hannah', '12345678');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `password_reset_temp`
+--
+
+CREATE TABLE `password_reset_temp` (
+  `email` varchar(250) NOT NULL,
+  `key` varchar(250) NOT NULL,
+  `expDate` datetime NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+--
+-- Dumping data for table `password_reset_temp`
+--
+
+INSERT INTO `password_reset_temp` (`email`, `key`, `expDate`) VALUES
+('lakshmishri30@gmail.com', '768e78024aa8fdb9b8fe87be86f64745447a234cf6', '2020-09-24 21:14:45'),
+('lakshmishri30@gmail.com', '768e78024aa8fdb9b8fe87be86f64745cd54e72a1f', '2020-09-24 21:16:07'),
+('lakshmishri30@gmail.com', '768e78024aa8fdb9b8fe87be86f647455ee3df2032', '2020-09-24 21:16:48'),
+('lakshmishri30@gmail.com', 'c81e728d9d4c2f636f067f89cc14862cebce937f0a', '2020-09-24 21:25:50'),
+('lakshmishri30@gmail.com', 'd5bd00eca3c3e58bca8afa3c45a1e72f488f35b339', '2020-09-24 21:26:57'),
+('lakshmishri30@gmail.com', 'd5bd00eca3c3e58bca8afa3c45a1e72f76b8c25280', '2020-09-24 21:34:29'),
+('lakshmishri30@gmail.com', 'd5bd00eca3c3e58bca8afa3c45a1e72f7509bafc7b', '2020-09-24 21:40:07'),
+('lakshmishri30@gmail.com', 'd5bd00eca3c3e58bca8afa3c45a1e72f2b3618f4d3', '2020-09-24 21:40:46'),
+('lakshmishri30@gmail.com', 'd5bd00eca3c3e58bca8afa3c45a1e72f5b78a0ef3d', '2020-09-24 21:42:10'),
+('lakshmishri30@gmail.com', 'd5bd00eca3c3e58bca8afa3c45a1e72f38eb86588e', '2020-09-24 21:48:44'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f314707b88abc61e', '2020-09-24 21:52:18'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f31470b3075076e1', '2020-09-25 17:34:18'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f3147031fac77b58', '2020-09-25 18:47:41'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f31470b39d4ebc11', '2020-09-25 18:55:20'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f314706f159449a2', '2020-09-25 19:40:16'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f31470e4d39ea8e2', '2020-09-25 20:16:06'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f31470d26d645ccf', '2020-09-25 20:18:38'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f31470ed72669965', '2020-09-25 20:19:28'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f314703a03b6662f', '2020-09-25 20:20:31'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f314701e15cec11a', '2020-09-25 20:24:03'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f314702fd315f5e6', '2020-09-26 17:15:17'),
+('sheebabuloo1@gmail.com', '769ee8bffac4d0e800a6ec0584f314704c9f149c06', '2020-09-26 17:16:01');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `register`
+--
+
+CREATE TABLE `register` (
+  `id` int(11) NOT NULL,
+  `username` varchar(20) NOT NULL,
+  `email` varchar(30) NOT NULL,
+  `password` varchar(15) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+--
+-- Dumping data for table `register`
+--
+
+INSERT INTO `register` (`id`, `username`, `email`, `password`) VALUES
+(1, 'sheetal24', '1899046@saec.ac.in', '12345678'),
+(2, 'Elon Musk', 'elonmu@gmail.com', '12345678');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `register2`
+--
+
+CREATE TABLE `register2` (
+  `Firstname` varchar(10) NOT NULL,
+  `Lastname` varchar(10) NOT NULL,
+  `PhoneNumber` varchar(10) NOT NULL,
+  `email` varchar(30) NOT NULL,
+  `password` varchar(15) NOT NULL,
+  `Confirmpassword` varchar(15) NOT NULL,
+  `id` int(30) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+--
+-- Dumping data for table `register2`
+--
+
+INSERT INTO `register2` (`Firstname`, `Lastname`, `PhoneNumber`, `email`, `password`, `Confirmpassword`, `id`) VALUES
+('Muruga', 'vinayaga', '9025212196', 'sheebabuloo1@gmail.com', 'Muruga@34', 'Muruga@34', 1),
+('Lakshmi', 'gowda', '7956789035', 'lakshmishri30@gmail.com', 'Lakshu@30', 'Lakshu@30', 2),
+('Mounika', 'B', '8078586787', 'mounikab@gmail.com', 'Mounika#123', 'Mounika#123', 3),
+('Shalini', 'Raja', '9785432166', 'shaliniraja17@yahoo.com', 'Shalini@123', 'Shalini@123', 4);
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `timeslat_tb`
+--
+
+CREATE TABLE `timeslat_tb` (
+  `timeslat_id` int(11) NOT NULL,
+  `time_slat` varchar(50) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+--
+-- Dumping data for table `timeslat_tb`
+--
+
+INSERT INTO `timeslat_tb` (`timeslat_id`, `time_slat`) VALUES
+(1, '09.00Am To 10.00Am'),
+(2, '10.30Am To 11.30Am'),
+(3, '12.00Pm To 01.00Pm'),
+(4, '01.30Pm To 02.30Pm'),
+(5, '03.00Pm To 04.00Pm'),
+(6, '04.30Pm To 05.30Pm'),
+(7, '06.00Pm To 07.00Pm'),
+(8, '07.30Pm To 08.30Pm');
+
+--
+-- Indexes for dumped tables
+--
+
+--
+-- Indexes for table `appointment`
+--
+ALTER TABLE `appointment`
+  ADD PRIMARY KEY (`Appointment_Id`);
+
+--
+-- Indexes for table `contact`
+--
+ALTER TABLE `contact`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `counseller_tb`
+--
+ALTER TABLE `counseller_tb`
+  ADD PRIMARY KEY (`counseller_id`);
+
+--
+-- Indexes for table `counsellor`
+--
+ALTER TABLE `counsellor`
+  ADD PRIMARY KEY (`counseller_id`);
+
+--
+-- Indexes for table `register`
+--
+ALTER TABLE `register`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `register2`
+--
+ALTER TABLE `register2`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `timeslat_tb`
+--
+ALTER TABLE `timeslat_tb`
+  ADD PRIMARY KEY (`timeslat_id`);
+
+--
+-- AUTO_INCREMENT for dumped tables
+--
+
+--
+-- AUTO_INCREMENT for table `appointment`
+--
+ALTER TABLE `appointment`
+  MODIFY `Appointment_Id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10012;
+
+--
+-- AUTO_INCREMENT for table `counseller_tb`
+--
+ALTER TABLE `counseller_tb`
+  MODIFY `counseller_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
+
+--
+-- AUTO_INCREMENT for table `counsellor`
+--
+ALTER TABLE `counsellor`
+  MODIFY `counseller_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
+
+--
+-- AUTO_INCREMENT for table `register`
+--
+ALTER TABLE `register`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+
+--
+-- AUTO_INCREMENT for table `register2`
+--
+ALTER TABLE `register2`
+  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+
+--
+-- AUTO_INCREMENT for table `timeslat_tb`
+--
+ALTER TABLE `timeslat_tb`
+  MODIFY `timeslat_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
+COMMIT;
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;

@@ -1,0 +1,92 @@
+body{
+margin:0;
+padding:0;
+background-image:url(s4.jpg);
+
+}
+.loginbox {
+	width:350px;
+	height:500px;
+	background-color:#F08080;
+	border: 1px solid #ccc;
+	display:inline-block;
+	top:  14%;
+	left: 35%;
+	bottom:20%;
+	position:absolute;
+	transform:translate{-50%,-50%);
+	 box-sizing:border-box;
+	 margin:8px 0;
+	 padding: 70px 30px;
+}
+.avatar{
+	width:50px;
+	height:50px;
+	border-radius:25%;
+	position:absolute;
+	top:-50px;
+	left:calc(25%-25px);
+}
+h1{
+	margin:0;
+	padding:0 0 20px;
+	text-align:center;
+	font-size:22px;
+}
+.loginbox p{
+	margin:0;
+	padding:0;
+	font-weight:bold;
+}
+.loginbox input{
+	width:100%;
+	margin-bottom:20px:
+}
+.loginbox input[type= "text"],input[type= "password"]
+{
+	margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+	padding:12px 20px
+	
+}
+
+.loginbox input[type= "button"],input[type= "login"]:hover
+{
+  width:200%;
+  height:200%;
+  background-color:#4CAF50;
+  color:white;
+  text-decoration:none;
+  padding: 12px;
+  display:inline-block;
+  margin: 8px;
+  border: 1px solid #ccc;
+  border-radius:50px;
+  cursor: pointer;
+
+} 
+.loginbox a{
+	text-decoration:none;
+	font-size:12px;
+	line-height:20px;
+	background-color:orange;
+}
+.loginbox a:hover
+{
+color:#ffc107;	
+}
+
+
+
+
+
+
+
+
+
+
+
+	
+	

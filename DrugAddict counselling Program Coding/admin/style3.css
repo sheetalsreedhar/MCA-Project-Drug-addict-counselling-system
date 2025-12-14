@@ -1,0 +1,13 @@
+body{
+margin:0;
+padding:0;
+}
+.footer {
+  padding: 20px; 
+  text-align: left-side; 
+  background: #ddd; 
+}
+.topnav-right{
+	float:right;
+}
+

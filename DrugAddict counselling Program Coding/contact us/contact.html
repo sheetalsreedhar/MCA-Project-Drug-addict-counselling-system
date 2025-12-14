@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>contact us</title>
+	<link rel="stylesheet" href="contact2_style.css">
+	<script language="javascript">
+    function check1()
+	{
+		alert("successfully message sent");
+	}
+	</script>
+</head>
+<body>
+	<div class ="container1">
+		<center>
+		<font face="times new roman" color="black" size="17">CONTACT US</font><br>
+		<h1><marquee><font face="times new roman" color="red">We would love to respond to your queries and help you succeed. Feel free to get in touch with us...!</font></marquee></h1><br>
+        
+		</center>
+		<div class="contact-box1">
+			<div class="contact-left" >
+		       <h3><b>SEND YOUR REQUEST</b></h3>
+			   <form action="contact.php" method="POST" name="f1">
+			        <div class="input-row">
+						<div class="input-group">
+							<label><b>First Name</b></label>
+							<input type="text" name="FirstName" placeholder="Enter first name"></br>
+						</div>
+						<div class="input-group">
+							<label><b>Last Name</b></label>
+							<input type="text" name="LastName" placeholder="Enter last name"></br>
+						</div>
+			        </div>
+					<div class="input-row">
+						<div class="input-group">
+							<label><b>Mobile number</b></label>
+							<input type="text" name="Mobilenumber" placeholder="Enter mobile number"></br>
+						</div>
+						<div class="input-group">
+							<label><b>E-mail</b></label>
+							<input type="email" name="Email" placeholder="Enter mail id"></br>
+						</div>
+					</div>
+				    <label><b>Message</b></label>
+					<textarea name="Message" rows="4" placeholder="write your message"></textarea>
+					<center>
+				    <button type="submit" name="submit" onclick="check1() "style= "background-color:CHOCOLATE; border-color:CHOCOLATE;color:white">Send</button>
+					<!--<button><a href="homepage.html">login</a></button>-->
+					<!--<input type="button" name="b1" value="sent" onclick="check1()">-->
+					</center>
+			   </form>
+			</div>
+			<div class="contact-right">
+			   <h3><b>REACH US</b></h3>
+			   <hr>
+			   <table>
+			   <tr>
+			       <td>E-mail:</td>
+		                         <td>contactus@gmail.com</td>
+			   </tr>
+			   <tr>
+			       <td>Phone number:</td>
+			       <td>044-2324268</td>
+			  </tr>
+			   <tr>
+			       <td>Address:</td>
+                                                       <td>#212, Ground floor, 7th street, Anna Nagar<br>                                                                Chennai-600001<br>
+			          Tamil Nadu
+			</td>
+			</tr>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

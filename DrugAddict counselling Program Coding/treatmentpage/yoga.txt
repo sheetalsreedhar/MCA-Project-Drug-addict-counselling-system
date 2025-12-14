@@ -1,0 +1,208 @@
+<html>
+<head>
+<title>yoga</title>
+<meta name="viewport" content="width=device-width, inital-scale=1">
+<link rel="stylesheet" href="yoga.css">
+<body>
+<center>
+<font face="times new roman" color="red" size="14"><B>yoga</B></font><br>
+<h1><marquee>yoga is the golden key that unlocks the door to peace,tranquility and joy</marquee></h1><br>
+<section>
+<center>
+<div class="slideshow-container">
+	<div class="mySlides fade">
+		<img src="th7.jpg" align="center" height="300px" width="300px" />
+	</div>
+		<div class="mySlides fade">
+		<img src="th8.jpg" align="center" height="300px" width="300px" />
+	</div>
+	<div class="mySlides fade">
+		<img src="th9.jpg" align="center" height="300px" width="300px" />
+	</div>
+	<div class="mySlides fade">
+		<img src="th10.jpg" align="center" height="300px" width="300px" />
+	</div>
+
+</div>
+</center>
+<br><br>
+</section>
+<section>
+<div style="text-align:center">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span>
+</div>
+</section>
+<section>
+<div style="text-align:left">
+<h1><b>Yoga:-</b></h1>
+<ul>
+<li><p>“The word ‘Yoga’ means ‘union.’ Union means you begin to experience the universality of who you are. For example, today, modern science proves to you beyond any doubt that the whole existence is just one energy manifesting itself in various forms. If this scientific fact becomes a living reality for you – that you begin to experience everything as one – then you are in Yoga. When you are in Yoga, you experience everything as a part of yourself. That is liberation, that is mukti, that is ultimate freedom.”</p></li>
+<li><p>Yoga is a group of physical, mental, and spiritual practices or disciplines which originated in ancient India.</p>
+</li>
+<li><p>“The methods and technologies of how to experience that which is beyond the physical is what is known as the science of Yoga.”</p></li>
+</ul>
+<h1>Types of yoga:-</h1>
+<b>1.ASHTANGA YOGA (PATANJALI'S ASHTANGA YOGA - EIGHT LIMB / STEP YOGA)</b><ul>
+<li><p>The basis of Ashtanga yoga is the Yoga sutras (Sanskrit Verses) of Patanjali. We will consider the different aspects of yoga while remaining under the guiding principles of Patanjali's Yoga (Ashtanga yoga). The Asana, Pranayama, Dharana, Dhyan & Samadhi or the Yama and Niyama are systematically described by Patanjali in his Sanskrit Sutras (verses).</p>
+</li></ul>
+<ol>
+<li>Yama (Principles)</li>
+<li>Niyama (Personal Disciplines)</li>
+<li>Asana (Yoga Positions or Yogic Postures)</li>
+<li>Pranayama (Yogic Breathing)</li>
+<li>Pratyahara (Withdrawal of Senses)</li>
+<li>Dharana (Concentration on Object)</li>
+<li>Dhyan (Meditation)</li>
+<li>Samadhi (Salvation)</li>
+</ol>
+<b>2.HATHA YOGA</b><ul>
+<li>
+<p>The term Hatha Yoga has been commonly used to describe the practice of asana (postures). The syllable 'ha' denotes the pranic (vital) force governing the physical body and 'tha' denotes the chitta (mental) force thus making Hatha Yoga a catalyst to an awakening of the two energies that govern our lives. More correctly the techniques described in Hatha Yoga harmonise and purify the body systems and focus the mind in preparation for more advanced chakra and kundalini practices.</p>
+</li>
+<li><p>The Hatha Yoga system includes asana along with the six shatkarmas (physical and mental detox techniques), mudras and bandhas (psycho-physiological energy release techniques) and Pranayama (pranic awakening practices). Fine tuning of the human personality at increasingly subtle levels leads to higher states of awareness and meditation.</p>
+</li></ul>
+<ol>
+<li>Yogasana(Yoga positions)</li>
+<li>Six shatkarmas(physical and mental detox techniques)</li>
+<li>Mudras and Bandhas(psycho-physiological energy release techniques)</li>
+<li>Pranayama</li>
+</ol>
+<b>3.JNANA YOGA</b><ul>
+<li><p>Jnana Yoga is the process of converting intellectual knowledge into practical wisdom. It is a discovery of human dharma in relation to nature and the universe. Jnana Yoga is described by tradition as a means to obtain the highest meditative state and inner knowledge.</p>
+</li>
+<li><p>Jnana literally means 'knowledge', but in the context of yoga it means the process of meditative awareness which leads to illuminative wisdom. It is not a method by which we try to find rational answers to eternal questions, rather it is a part of meditation leading to self-enquiry and self-realisation.</p>
+</li></ul>
+<p><b>Some of the components of Jnana Yoga are :</b></p>
+<ol>
+<li>Not believing but realising</li>
+<li>Self-awareness leading to self-analysis</li>
+<li>Experiencing knowledge</li>
+<li>Realising the personal nature</li>
+<li>Developing intuitive wisdom</li>
+<li>Experiencing inner unity
+</li>
+</ol>
+<b>4.MANTRA YOGA</b><ul>
+<li><p>Japa Yoga, Requirements, State of Consciousness in Matra Yoga, Methods of Chanting, Effects of Mantra, How to Practice & Rules of Mantra Chanting)</p>
+</li>
+<li><p>Mantra Yoga has its origin in Vedic Sciences and also in Tantra, in fact all the verses in Vedas are called mantras, it is said that any person who can chant or sing Vedas can achieve the ultimate salvation or union with supreme consciousness only by chanting the mantras, which is the aim Mantra Yoga</p>
+</li></ul>
+<b>5.BHAKTI YOGA</b>
+<ul>
+<li>
+<p>Bhakti is a Yoga of devotion or complete faith. This faith is generally in the God or supreme consciousness in any of the forms. It may be Lord Rama, Krishna, Christ, Mohammed, Buddha etc. It may be a Guru for his disciples.</p>
+</li>
+<li>
+<p>Important thing is the person interested in following this path should have very strong emotional bond with the object of faith. The flow of emotional energy is directed to this object. Mostly people suppress their emotions and that often reflects in the form of physical and mental disorders. This Bhakti Yoga releases those suppressed emotions and brings the purification of inner self.</p>
+</li>
+<li>
+<p>Continuous meditation of God or object of faith gradually decrease the ego of the practitioner, which further prevents new distractions, fickleness or even pain and induces strong bonds of love. Slowly the practitioner looses the self identity and becomes one with the object of faith, this is a state of self realization.</p>
+</li>
+</ul>
+<b>6.KUNDALINI YOGA (FROM THE TANTRAS)</b>
+<ul>
+<li><p>Japa Yoga, Requirements, State of Consciousness in Matra Yoga, Methods of Chanting, Effects of Mantra, How to Practice & Rules of Mantra Chanting)</p>
+</li>
+<li><p>This system of Yoga is concerned with awakening of the psychic centers or chakras, which exists in every individual. (Please refer to the figure) There are six main chakras in the human beings.</p>
+</li>
+<li><p>The mind is made up of different subtle layers. Each of these layers progressively are associated with the higher levels of consciousness. Each of these levels are related to the different chakra or psychic center located throughout the psychic body. There are no of other chakras apart from the six main, which are associated with planes below the human level. In all we have chakras that connect us to animal levels of mind, to the instinctive realms of being or to the sublime heights of consciousness</p>
+</li>
+<li><p>In Kundalini Yoga, higher-level chakras are awakened and also the activities associated with these higher psychic centers.The basic method of awakening involves deep concentration on these chakras and forcing their arousal. Asanas, pranayama, mudra and bandha and other forms of Yoga such as Mantra Yoga are also used to stimulate the awakening.</p>
+</li>
+</ul>
+<b>7.KARMA YOGA</b><ul>
+<li><p>Karma Yoga is a path of devotion to the work. One looses his identity while working, only selfless work remains. This state is very difficult to achieve. Generally some rewards or incentives or outcome follows the work and one is attached to this reward or incentive. This is not the Karma Yoga. Non-attachment with the work and becoming the perfect instrument of the super consciousness in this manifested universe is the ultimate aim of Karma Yoga.</p>
+</li>
+<li><p>In the initial stages of Karma Yoga, individual possesses strong sense of ego and consciously or unconsciously he is attached to the fruits of his efforts or at least praise or recognition but by continuous involvement in the work and change in mental attitude, one can surely disassociate himself from the ego and his own personality. In this state the work becomes worship to the God, it becomes spiritual, also the individual becomes expert, skilled and Yogi. He achieves stability of mind in all conditions, he is not disturbed or excited or happy in any of the situations. He becomes divine & his actions represent God's will.</p>
+</li>
+<li><p>The essence of Karma Yoga as extracted from 'Bhagvad Gita' says: The world confined in its own activity except when actions are performed as worship of God. Therefore one must perform every action sacramentally and be free of your attachments to the results.</p>
+</li></ul>
+<b>8.KRIYA YOGA</b>
+<ul>
+<li>
+<p>The word kriya means 'activity' or 'movement' and refers to the activity or movement of consciousness. Kriya also refers to a type of practical or preliminary practice leading to total union, the final result of practice. Kriya Yoga does not curb mental fluctuations but purposely creates activity and awakening in consciousness. In this way all faculties are harmonised and flower into their fullest potential.</P>
+</li>
+<li>
+<P>Kriya Yoga originated in antiquity and evolved over time through practise and experience. The full form of Kriya Yoga consists of over 70 kriyas out of which only 20 or so are commonly known.</P>
+</li>
+<li>
+<P>The kriya practices are inscribed in numerous tantric texts written in Sanskrit. To date only a few of these have been translated into other languages. The most authoritative magna opus on the subject of Kriya.</P>
+</li>
+<li>
+<P>The practices of Kriya Yoga were propagated by Swami Satyananda Saraswati from secret teachings described in the Yoga and Tantra Shastras. The kriyas, as taught by Satyananda Yoga?, are one of only two systems of Kriya Yoga recognized the world over, the other being that of Paramahamsa Yogananda.</p>
+</li>
+</ul>
+<b>9.SWARA YOGA</b><ul>
+<li>
+<p>Swara is Sanskrit word, meaning sound or note. It is also a continuous flow of air through one nostril. Yoga means union, so Swara yoga is a science which is realization of cosmic consciousness through control and manipulation of breath.</P>
+</li>
+<li>
+<P>Swara Yoga is science which is a complete study, observations, control and manipulation of breath or Swara. Pranayama is only related to control of breath in various ways. In swara yoga, you will find association of breath in relation to activities of sun, moon, various seasons, physical and mental conditions of individuals etc. So Swara Yoga is more comprehensive in theory and practices related to breath.</p>
+</li></ul>
+<b>10.RAJA YOGA</b><ul>
+<li>
+<p>Raja Yoga usually refers to the system of yoga that is described in the Yoga Sutras of Sage Patanjali. In this ancient text Sage Patanjali describes eight stages of yoga which are known collectively as Raja Yoga.</P>
+</li>
+<li>
+<P>Raja Yoga is a comprehensive yoga system which deals with the refinement of human behaviour and personality through the practice of the yamas (restraint) and niyamas (disciplines); attainment of physical health and vitality through asanas (postures) and pranayamas (pranic breathing techniques); management of mental and emotional conflicts and development of awareness and concentration through pratyahara (sensory withdrawal) and dharana (concentration); and developing the creative aspect of consciousness for transcendental awareness through dhyana (meditation) and samadhi (absorption in the universal identity).</p>
+</li>
+</ul>
+<h1> Benefits of Yoga:-</h1>
+<ul><li>
+<p>Maintaining a regular yoga practice can provide physical and mental health benefits</p>
+</li>
+<li>
+<p>“The purpose of yoga is to build strength, awareness and harmony in both the mind and body.”</p>
+</li></ul>
+<h1>Physical benefits:-</h1>
+<p>“The relaxation techniques incorporated in yoga can lessen chronic pain, such as lower back pain, arthritis, headaches and carpal tunnel syndrome,” explains Dr. Nevins. “Yoga can also lower blood pressure and reduce insomnia"</p>
+<p>Other physical benefits of yoga include:</p>
+<ul>
+<li><p>increased flexibility</p></li>
+<li><p>increased muscle strength and tone</p></li>
+<li><p>improved respiration, energy and vitality</p></li>
+<li><p>maintaining a balanced metabolism</p></li>
+<li><p>weight reduction</p></li>
+<li><p>cardio and circulatory health</p></li>
+<li><p>improved athletic performance</p></li>
+<li><p>protection from injury</p></li>
+</ul> 
+<h1>Mental benefits:-</h1>
+<p>one of the best benefits of yoga is how it helps a person manage stress, which is known to have devastating effects on the body and mind. “Stress can reveal itself in many ways, including back or neck pain, sleeping problems, headaches, drug abuse, and an inability to concentrate,” says Dr. Nevins. “Yoga can be very effective in developing coping skills and reaching a more positive outlook on life.”</p>
+<iframe width="640" height="315" src="https://www.youtube.com/embed/J6HxEjphDCI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<iframe width="640" height="315" src="https://www.youtube.com/embed/aIIEI33EUqI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>	
+<br><br>
+<iframe width="640" height="315" src="https://www.youtube.com/embed/zi7qIMXNhA0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<iframe width="640" height="315" src="https://www.youtube.com/embed/zEAd2z1knwc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+</section>
+<script>
+var slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  var i;
+  var slides = document.getElementsByClassName("mySlides");
+  var dots = document.getElementsByClassName("dot");
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}    
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+  setTimeout(showSlides, 2000); // Change image every 2 seconds
+}
+</script>
+</body>
+</head>
+</html>

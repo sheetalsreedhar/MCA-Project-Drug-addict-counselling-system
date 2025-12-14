@@ -1,0 +1,95 @@
+*{
+	margin:0;
+	padding: 0;
+}
+body
+{
+	background: url(conus.jpg);
+	font-size: 14px;
+}
+.container1{
+	width: 80%;
+	margin: 50px auto;
+}
+.contact-box1{
+	background: #FFA07A;
+	display: flex;
+}
+.contact-left{
+	flex-basis: 60%;
+	padding: 40px 60px;
+}
+.contact-right{
+	flex-basis: 40%;
+	padding: 40px;
+	background: #D0D3D4;
+	color: #34495E ;
+}
+h1
+{
+	margin-bottom: 10px;
+}
+.container1 p{
+	margin-bottom: 40px;
+}
+.input-row{
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 20px;
+}
+.input-row .input-group{
+	flex-basis: 45%;
+	
+}
+input{
+	width: 100%;
+	border: 1px solid #ccc;
+	outline: none;
+	padding-bottom: 5px;
+	box-sizing: border-box;
+
+	
+}
+textarea
+{
+	width:100%;
+	border: 1 px solid #ccc;
+	outline: none;
+	padding: 10px;
+	box-sizing: border-box;
+
+}
+label
+{
+	margin-bottom: 6px;
+	display: block;
+	color: black;
+}
+button
+{
+	background: #1c00b5;
+	width: 100px;
+	border: none;
+	outline:  none;
+	color: #fff;
+	height: 36px;
+	border-radius: 31px;
+	margin-top: 20px;
+}
+.contact-left h3{	
+	color: #7B241C;
+	font-weight: 600;
+	margin-bottom: 30px;
+	
+}
+.contact-right h3{	
+	font-weight: 600;
+	margin-bottom: 30px;
+}
+tr td:first-chlid{
+	padding-right: 20px;
+}
+tr td
+{
+	padding-top: 20px;
+}
